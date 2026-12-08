@@ -1,6 +1,8 @@
 Django MapStore2 Adapter
 ========================
 
+This repository is archived and no longer maintained. The maintained version is https://github.com/GeoNode/django-mapstore-adapter
+
 .. image:: http://2013.foss4g.org/wp-content/uploads/2013/01/logo_GeoSolutions_quadrato.png
    :target: https://www.geo-solutions.it/
    :alt: GeoSolutions
